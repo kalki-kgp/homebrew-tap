@@ -1,4 +1,4 @@
-cask "stash" do
+cask "stash-clipboard" do
   version "1.0.1"
   sha256 "7d2280a9bc3346372871610a2da8a42d3de54ed51d0d44b72d88772b624ef6f1"
 
