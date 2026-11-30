@@ -1,6 +1,6 @@
 cask "stash-clipboard" do
-  version "1.0.1"
-  sha256 "7d2280a9bc3346372871610a2da8a42d3de54ed51d0d44b72d88772b624ef6f1"
+  version "1.0.2"
+  sha256 "a2e6295f402146ef0d3b42a4580955315e78bf53796b20b48a6b8a0d181be00f"
 
   url "https://github.com/kalki-kgp/stash/releases/download/v#{version}/Stash-#{version}.dmg"
   name "Stash"
